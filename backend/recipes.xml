@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<catalogue_culinaire>
+    <!-- 1. Déjeuner -->
+    <recette id="101" categorie="Dejeuner">
+        <nom>Omelette Paysanne</nom>
+        <ingredients>
+            <ingredient quantite="3">oeuf</ingredient>
+            <ingredient quantite="2">pomme de terre</ingredient>
+            <ingredient quantite="50g">fromage</ingredient>
+            <ingredient quantite="1">oignon</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">15</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Faire revenir les pommes de terre, battre les oeufs et verser le tout dans la poêle.</instructions>
+    </recette>
+
+    <!-- 2. Diner -->
+    <recette id="102" categorie="Diner">
+        <nom>Poulet au Curry Rapide</nom>
+        <ingredients>
+            <ingredient quantite="2">blanc de poulet</ingredient>
+            <ingredient quantite="20cl">lait de coco</ingredient>
+            <ingredient quantite="2 cuillères">curry</ingredient>
+            <ingredient quantite="1">oignon</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">20</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Couper le poulet, le faire dorer avec l'oignon, ajouter le curry et le lait de coco.</instructions>
+    </recette>
+
+    <!-- 3. Végétarien -->
+    <recette id="103" categorie="Vegetarien">
+        <nom>Salade de Pates Fraiche</nom>
+        <ingredients>
+            <ingredient quantite="200g">pates</ingredient>
+            <ingredient quantite="10">tomate cerise</ingredient>
+            <ingredient quantite="1">concombre</ingredient>
+            <ingredient quantite="facultatif">fromage</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">12</temps_preparation>
+        <difficulte>Tres Facile</difficulte>
+        <instructions>Cuire les pâtes, couper les légumes et mélanger avec une vinaigrette.</instructions>
+    </recette>
+
+    <!-- 4. Diner -->
+    <recette id="104" categorie="Diner">
+        <nom>Gratin de Pates au Fromage</nom>
+        <ingredients>
+            <ingredient quantite="250g">pates</ingredient>
+            <ingredient quantite="100g">fromage</ingredient>
+            <ingredient quantite="30cl">creme fraiche</ingredient>
+            <ingredient quantite="pincée">sel</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">30</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Mélanger les pâtes cuites avec la crème et le fromage, puis gratiner au four.</instructions>
+    </recette>
+
+    <!-- 5. Dessert -->
+    <recette id="105" categorie="Dessert">
+        <nom>Mousse au Chocolat</nom>
+        <ingredients>
+            <ingredient quantite="200g">chocolat</ingredient>
+            <ingredient quantite="6">oeuf</ingredient>
+            <ingredient quantite="pincée">sel</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">20</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Faire fondre le chocolat, incorporer les jaunes, puis battre les blancs en neige et les mélanger délicatement au chocolat.</instructions>
+    </recette>
+
+    <!-- 6. Végétarien -->
+    <recette id="106" categorie="Vegetarien">
+        <nom>Ratatouille Provençale</nom>
+        <ingredients>
+            <ingredient quantite="1">aubergine</ingredient>
+            <ingredient quantite="2">courgette</ingredient>
+            <ingredient quantite="3">tomate</ingredient>
+            <ingredient quantite="1">poivron</ingredient>
+            <ingredient quantite="2">oignon</ingredient>
+            <ingredient quantite="2">ail</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">45</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Couper tous les légumes en dés. Faire revenir les oignons et l'ail, puis ajouter les autres légumes. Mijoter à feu doux.</instructions>
+    </recette>
+
+    <!-- 7. Diner -->
+    <recette id="107" categorie="Diner">
+        <nom>Saumon à l'Aneth</nom>
+        <ingredients>
+            <ingredient quantite="2">pavé de saumon</ingredient>
+            <ingredient quantite="1">citron</ingredient>
+            <ingredient quantite="1 bouquet">aneth</ingredient>
+            <ingredient quantite="20g">beurre</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">15</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Placer le saumon dans un plat, arroser de citron. Ajouter l'aneth et des noisettes de beurre. Cuire au four à 180°C.</instructions>
+    </recette>
+
+    <!-- 8. Diner -->
+    <recette id="108" categorie="Dejeuner">
+        <nom>Quiche Lorraine</nom>
+        <ingredients>
+            <ingredient quantite="1">pate brisée</ingredient>
+            <ingredient quantite="200g">lardon</ingredient>
+            <ingredient quantite="3">oeuf</ingredient>
+            <ingredient quantite="20cl">creme fraiche</ingredient>
+            <ingredient quantite="100g">fromage</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">40</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Etaler la pâte. Faire dorer les lardons. Mélanger oeufs, crème et fromage. Verser sur la pâte et cuire au four.</instructions>
+    </recette>
+
+    <!-- 9. Diner -->
+    <recette id="109" categorie="Diner">
+        <nom>Soupe à l'Oignon</nom>
+        <ingredients>
+            <ingredient quantite="4">oignon</ingredient>
+            <ingredient quantite="1L">bouillon de boeuf</ingredient>
+            <ingredient quantite="4 tranches">pain</ingredient>
+            <ingredient quantite="100g">fromage</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">35</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Caraméliser les oignons. Ajouter le bouillon. Servir avec du pain gratiné au fromage par-dessus.</instructions>
+    </recette>
+
+    <!-- 10. Dejeuner -->
+    <recette id="110" categorie="Dejeuner">
+        <nom>Galettes de Sarrasin</nom>
+        <ingredients>
+            <ingredient quantite="250g">farine de sarrasin</ingredient>
+            <ingredient quantite="1">oeuf</ingredient>
+            <ingredient quantite="50cl">eau</ingredient>
+            <ingredient quantite="1 tranche">jambon</ingredient>
+            <ingredient quantite="1">oeuf</ingredient>
+            <ingredient quantite="50g">fromage</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">25</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Préparer la pâte à galette. Cuire à la poêle, ajouter le jambon, l'oeuf et le fromage au milieu pendant la cuisson.</instructions>
+    </recette>
+
+    <!-- 11. Diner -->
+    <recette id="111" categorie="Diner">
+        <nom>Boeuf Bourguignon Rapide</nom>
+        <ingredients>
+            <ingredient quantite="500g">boeuf</ingredient>
+            <ingredient quantite="25cl">vin rouge</ingredient>
+            <ingredient quantite="200g">champignon</ingredient>
+            <ingredient quantite="2">carotte</ingredient>
+            <ingredient quantite="1">oignon</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">60</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Faire revenir la viande et l'oignon. Ajouter les carottes, les champignons et le vin rouge. Laisser mijoter longuement.</instructions>
+    </recette>
+
+    <!-- 12. Salade -->
+    <recette id="112" categorie="Salade">
+        <nom>Salade César</nom>
+        <ingredients>
+            <ingredient quantite="1">laitue</ingredient>
+            <ingredient quantite="2">blanc de poulet</ingredient>
+            <ingredient quantite="1 poignée">crouton</ingredient>
+            <ingredient quantite="50g">parmesan</ingredient>
+            <ingredient quantite="1">sauce cesar</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">15</temps_preparation>
+        <difficulte>Tres Facile</difficulte>
+        <instructions>Griller le poulet, couper la salade. Mélanger le tout avec les croûtons, le parmesan et la sauce.</instructions>
+    </recette>
+
+    <!-- 13. Dessert -->
+    <recette id="113" categorie="Dessert">
+        <nom>Crêpes Sucrées</nom>
+        <ingredients>
+            <ingredient quantite="250g">farine</ingredient>
+            <ingredient quantite="3">oeuf</ingredient>
+            <ingredient quantite="50cl">lait</ingredient>
+            <ingredient quantite="1 sachet">sucre vanillé</ingredient>
+            <ingredient quantite="20g">beurre</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">20</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Mélanger les ingrédients pour obtenir une pâte lisse. Cuire les crêpes dans une poêle beurrée bien chaude.</instructions>
+    </recette>
+
+    <!-- 14. Diner -->
+    <recette id="114" categorie="Diner">
+        <nom>Risotto aux Champignons</nom>
+        <ingredients>
+            <ingredient quantite="250g">riz arborio</ingredient>
+            <ingredient quantite="300g">champignon</ingredient>
+            <ingredient quantite="1L">bouillon de légumes</ingredient>
+            <ingredient quantite="50g">parmesan</ingredient>
+            <ingredient quantite="1">echalote</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">35</temps_preparation>
+        <difficulte>Moyen</difficulte>
+        <instructions>Faire revenir l'échalote et les champignons. Ajouter le riz, puis le bouillon louche après louche en remuant.</instructions>
+    </recette>
+
+    <!-- 15. Diner -->
+    <recette id="115" categorie="Diner">
+        <nom>Tacos de Crevettes</nom>
+        <ingredients>
+            <ingredient quantite="12">crevette</ingredient>
+            <ingredient quantite="4">tortilla</ingredient>
+            <ingredient quantite="1">avocat</ingredient>
+            <ingredient quantite="1">citron vert</ingredient>
+            <ingredient quantite="un peu">coriandre</ingredient>
+        </ingredients>
+        <temps_preparation unite="minutes">20</temps_preparation>
+        <difficulte>Facile</difficulte>
+        <instructions>Saisir les crevettes. Écraser l'avocat avec du citron vert. Garnir les tortillas avec la préparation et finir avec la coriandre.</instructions>
+    </recette>
+</catalogue_culinaire>
