@@ -1,6 +1,7 @@
 import xml.etree.ElementTree as ET
 import os
 import json
+from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
@@ -11,6 +12,7 @@ try:
 except ImportError:
     genai = None
 
+load_dotenv()
 app = FastAPI(title="Recipe AI Backend")
 
 # Allow requests from the React frontend (running on Vite's default ports)
@@ -124,7 +126,7 @@ async def recommend_recipe(request: RecommendationRequest):
         """
         
         response = client.models.generate_content(
-            model='gemini-2.5-flash',
+            model='gemini-3-flash-preview',
             contents=prompt,
             config=genai.types.GenerateContentConfig(response_mime_type="application/json")
         )
